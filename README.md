@@ -59,6 +59,9 @@ The extension outputs markdown containing:
 - **GitHub Sponsors** - Your sponsoring activity (self only)
 - **Profile Stats** - Stars, followers, following counts
 
+> [!NOTE]
+> See an example at [this gist of my 20219 GitHub Wrapped](https://gist.github.com/joshbeckman/f6bdac657901e1fe3e862c8e4c0a7d98) generated with this script.
+
 ## Data Source
 
 This tool uses GitHub's GraphQL API `contributionsCollection` endpoint, which provides the same data shown on your GitHub profile's contribution graph:
